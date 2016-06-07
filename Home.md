@@ -64,3 +64,11 @@ Photoluminescence PL in function of T - Laura herz
 - simple model Linewidth = zero + gamma Lo
 - Wright, Verdi et al. Nat commuic 7, 11755 (2016)
 
+# F.G. Eich
+modern trends in quantum magnetism
+*Giant magnetoresistance: in the MR there is a bias magnet that ensure the perpendicularly of spins
+* racetrack memory
+* topological domain walls. If you have two voundaries and you twist the two spin vectors, the relative rotation is important. It is a topological properties.
+* Skyrmions: are stable magnetic structures. you can not remove them just by applying a transformation.
+    - The energy depends on the SO of the system F = ... + Sum D_ij (MixMj)
+    - if you put a magnetic field , you create "fields" of strange objects.
