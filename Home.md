@@ -30,3 +30,27 @@ Modelling requires
 - Umklaup scattering reduce the momentum,
 - Cite M. Omini and a. sparavigna , il nuovo cimento D 19, 1537 (1997)
 Graphene: first hypotesis was to ignore phonon out of the plane (z), but they are actually about 50% of the total k.
+- G. Fugallo et al. Nanoletters 14(11) 6109-6114-2015
+
+- Callaway model: developed in 1964 for germanium 2D.
+    - similar to 3D low temperature. 2D system at room temperature behaves like the 3D.  Is similar to the single mode.
+
+### electron - phonon coupling in bismuth.
+- too small for any practical applications.
+- you can solve it in a adiabatic fashion
+
+
+Q/A
+- Lorenzo: maximum is always wrong. But also at larger temperature, so 
+
+
+#Jarvist
+Disorder in semicondctor for photovoltaics.
+- ternary and uaternary compounds, hve lot more entropy. Even 0K, even for "perfect" crystals.
+- sombrero potential. Solution are known, the probability can be derived. Then we can impose the bose distribution.
+- Sturm sequencies. 
+
+# 
+### Seeback effect
+* VASP+PBE sp + BoltzTrap
+- Ni3Sn2S2: metallic, non magnetic, no d-states below fermi level.
