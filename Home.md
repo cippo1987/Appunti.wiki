@@ -94,3 +94,10 @@ Spin spiral wave in gamma-iron. advances in physics 47(1), 91, 1998
 Work with Gross
 
 ### Magnon with DFT
+
+#  Tristan muller gr. Gross
+### magnetic domain walls from ab initio
+- usually treated semiclassical with llg approx.
+
+- model to thread them: Short distance exchange dominates, long distance dipole dipole, higher order term in 1/c expansion QED hamiltonian  Itoh 1965
+ 
