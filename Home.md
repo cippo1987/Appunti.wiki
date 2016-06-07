@@ -59,3 +59,8 @@ Disorder in semicondctor for photovoltaics.
 frolich e-ph coupling.  Different effects are related to real part or imaginary part of self energy.
 
 - Electron linewidtsh and lifetimes. tau= htagliato/2 Im self energy
+### MAPI
+Photoluminescence PL in function of T - Laura herz
+- simple model Linewidth = zero + gamma Lo
+- Wright, Verdi et al. Nat commuic 7, 11755 (2016)
+
