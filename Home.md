@@ -54,3 +54,8 @@ Disorder in semicondctor for photovoltaics.
 ### Seeback effect
 * VASP+PBE sp + BoltzTrap
 - Ni3Sn2S2: metallic, non magnetic, no d-states below fermi level.
+
+#Carla Verdi
+frolich e-ph coupling.  Different effects are related to real part or imaginary part of self energy.
+
+- Electron linewidtsh and lifetimes. tau= htagliato/2 Im self energy
