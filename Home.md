@@ -72,3 +72,25 @@ modern trends in quantum magnetism
 * Skyrmions: are stable magnetic structures. you can not remove them just by applying a transformation.
     - The energy depends on the SO of the system F = ... + Sum D_ij (MixMj)
     - if you put a magnetic field , you create "fields" of strange objects.
+Landau-lifshitz-gilbert equation :magnetization does notchange in magnutude delta t M = Beff x M
+Free energy is constante \delta F[M} = 0
+
+How does Magnetic interact with QM?
+-Coloumb interaction is charge charge
+-pauli exclusion principle
+
+### Itinerant Magnetism: eletron gas
+- H = T + W
+- there is a critical density at when the exchange energy is more important than the kinetic one.
+- Ruderman-Kittel-Kasuya-Yosida:
+ - interaction of spin mediated by eectron gas, similar to friedel oscillation. 
+### Spiral wave in uniform electron gas. HF is not the GS. So the paramagnetic gas is not the GS.
+The fermi sphere is actualy  peanut like frmi surfcace, at the side of sphere there is up and down.
+
+Spin spiral wave in gamma-iron. advances in physics 47(1), 91, 1998
+### pauli hamiltonian 
+-introduce spin coupling. E x p spin orbital interaction. 
+- Breit hamiltonian, is the electron -electron equivalent.
+Work with Gross
+
+### Magnon with DFT
