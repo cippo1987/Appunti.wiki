@@ -11,4 +11,8 @@
 ### NEXAFS and XPS
 * prediction of spectra: DFT basede
 * PAW, substituted with a  PAW with a core hole
-* 
+* XCH excited core hole: atom is constrained in an excited stte
+* XAS spectra are obtained by a Fermi golden rule
+* Techniques are probes of molecular disposition.
+
+Codes are VASP and QE.
