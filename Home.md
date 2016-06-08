@@ -134,3 +134,9 @@ So you need to do a quasiparticle correction. But now you overextimate., so you 
 ### exciton wave function
 *H_BSE\PSI_lamba = E_Lambda\Psy_Lambda
 * you can represent the excition. 
+
+
+# norah hoffman Gr. A. Rubio
+DFT + QED = quantised light.
+Linear TDDDFT, extended to electron-phonotn system.
+*Linear 
