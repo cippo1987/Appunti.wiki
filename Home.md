@@ -118,3 +118,12 @@ Dyson equation G=G_H + G_h \SigmaG
 G0W0
 with static hamiltonian i find a delta peak
 with many body G I can observe: broadening of peak + satellites peaks..
+G0W) correct the band gap rpoblem of DFT, but it is not a rigid shift.
+Works well for poorly correlated
+
+2particles neutralexcitation
+neutral excitation, the charge of the sstem doesnt change: electron CB, hole VB.
+RPA = you neglet the exchange correlation
+
+RPA self consistent description of electron-hole that speak each other with some interaction bare dipole dipole
+Static GW-BetherSalpeter, you create a bound state (Exciton)
