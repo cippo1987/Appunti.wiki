@@ -127,3 +127,10 @@ RPA = you neglet the exchange correlation
 
 RPA self consistent description of electron-hole that speak each other with some interaction bare dipole dipole
 Static GW-BetherSalpeter, you create a bound state (Exciton)
+
+* If you calculate SrTiO3 with RPA, you have an underextimated band gap and the energy is wrong.
+So you need to do a quasiparticle correction. But now you overextimate., so you need to move to BSE, that rearrange te transitions weights.
+
+### exciton wave function
+*H_BSE\PSI_lamba = E_Lambda\Psy_Lambda
+* you can represent the excition. 
