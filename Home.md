@@ -198,3 +198,9 @@ Idea is to reproduce spectral function, without passing by Self energy which is 
 So the introduce an effective potential which is real and local, and is selfstanding.
 
 
+# Sinha roy
+Cluser very small. LSPR.
+
+# Ryan mc millan gr lorenzo stella and myrta gruning
+2D + nanoparticles. Plasmonic field enhancement.
+nanoparticle experience a nanoparticle field.
