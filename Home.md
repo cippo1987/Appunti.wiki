@@ -189,4 +189,12 @@ Only approachable thing is perturbation theory
 *formaly G=G0+g0S[g]g formal way legengre transform of free energy wrt G
 pratical way perturbation theory, skeleton series, luttinger and ward 1960
 
-* F
+* Fara says it convergs, but probably to wrong number.
+kozik ferrer, georges, prl 114 156402 2015
+
+# Marco Vanzini
+Many body calculations
+Idea is to reproduce spectral function, without passing by Self energy which is nn local and imaginary
+So the introduce an effective potential which is real and local, and is selfstanding.
+
+
