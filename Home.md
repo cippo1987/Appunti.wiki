@@ -139,4 +139,54 @@ So you need to do a quasiparticle correction. But now you overextimate., so you 
 # norah hoffman Gr. A. Rubio
 DFT + QED = quantised light.
 Linear TDDDFT, extended to electron-phonotn system.
-*Linear 
+*Linear dynamic vs non dynamic
+
+
+#Brian Cunningham
+CCCP5 quasiparticle Self consistent GW  QSGW
+* description of fotodescription, inverse photoemission, absorption.
+* DFT problems, not excited states, too many XC potential, KS eigenvalues phsyical meaning, spectroscopic quantities not well represented.
+### QSGW
+Hedin's GWA
+\Sigma contains exchabge and correlations. 
+Ekn, = E_LDA + Z (phi|sigma - E_XC|phi>
+* improvement over LDA, PRL96(2006) Schilfgaarde
+
+problems: depends on LDA, systematically underextimate, approximation as RPA, introduces self-consistency.
+
+* The starting point are from the KS hamiltonian, that is used to calcolate Sigma(omega)
+* inclusion of SelfConsistency. but more importantily QSGW does not depends on DFT
+
+
+### lm suite (Questaa)
+- Full potential LMTO DFT Code
+- smoothed hankel, convolution of regular hankel with a gausian. 
+- muffin tin
+
+### BSE
+* MBPT = self energy replaces V_XC
+* W = (1- V PI)^-1 V
+* PI Calculated at the RPA level, ned to go beyond this for proper description of polarisation
+PI_BSE = (1- PI K)-1 PI
+K = \delta Sigma / Delta G 4 point object
+
+# Marilena Tzavala
+### building approx to capture excitonic effects of correlated electrons. (NiO)
+BSE = E_Abs = E_add +E_Rem +E_eh
+
+* how to correct GW shifted spectra.
+
+#Walter Tarantino
+Lucia reining - Lsi politechnique france.
+MBPT : G(r1,t1;r2,t2)
+Path integral Feynman 1948, berezin 1966 way to visualize scattering 
+* functional-differential Schwinger 1951, less tudid, but used to derive formaly GW
+Only approachable thing is perturbation theory
+* G = G0 +G0vG0+g0vG0vG0+/...  this is probably only asymptotically cnverging, few terms improve, too many diverge, than converge again?
+* solution is to introduce dyson equation, with the self energym and then eprturbate it.
+* instead of taylor expansion, we use a functional expansion, so G= 1/ G0^-1 - (vG0+vG0G0vG0) ,this object converges even if the series doesnt.
+
+*formaly G=G0+g0S[g]g formal way legengre transform of free energy wrt G
+pratical way perturbation theory, skeleton series, luttinger and ward 1960
+
+* F
