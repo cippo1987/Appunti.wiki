@@ -115,4 +115,6 @@ We need to include screenening and polarizability
 G = G_H+G_H\SigmaG_H + G_H\SigmaG_H\SigmaG_H
 Dyson equation G=G_H + G_h \SigmaG
 
-
+G0W0
+with static hamiltonian i find a delta peak
+with many body G I can observe: broadening of peak + satellites peaks..
