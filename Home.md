@@ -101,3 +101,18 @@ Work with Gross
 
 - model to thread them: Short distance exchange dominates, long distance dipole dipole, higher order term in 1/c expansion QED hamiltonian  Itoh 1965
  
+# Franziska hegner
+### failure of DFT with prussian blue
+
+#Lorenzo 
+Spectroscopy and elecronic excitation
+Is DFT good enough to describe excitation.
+We need to include screenening and polarizability
+### 1 particle excitation
+*  1 particle exxcitation is a fermion that move in space-time
+* we need a propagator that describes the IPS or fotoemision
+* The propagation of a particle change the system, that change the propagation that change the propagation etc: Dyson equation
+G = G_H+G_H\SigmaG_H + G_H\SigmaG_H\SigmaG_H
+Dyson equation G=G_H + G_h \SigmaG
+
+
